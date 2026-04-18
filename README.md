@@ -111,7 +111,14 @@ AETHER-ETL is evolving towards a zero-human-intervention model:
    ```bash
    docker compose up --build -d
    ```
-3. **Access Control Panels:**
+3. **Start the Frontend Dashboard:**
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+4. **Access Control Panels:**
+   - **Frontend Dashboard:** [http://localhost:3000](http://localhost:3000)
    - **Airflow Orchestrator:** [http://localhost:8080](http://localhost:8080) (Admin/Admin)
    - **Monitoring Dashboard:** [http://localhost:3020](http://localhost:3020)
    - **Metrics API:** [http://localhost:8000/docs](http://localhost:8000/docs)
