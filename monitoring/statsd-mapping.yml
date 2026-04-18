@@ -1,0 +1,6 @@
+mappings:
+  - match: "airflow.*"
+    match_type: glob
+    name: "airflow_metric"
+    labels:
+      metric: "$1"

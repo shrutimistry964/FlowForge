@@ -1,0 +1,11 @@
+apache-airflow==2.9.3
+apache-airflow-providers-postgres==5.11.3
+psycopg2-binary==2.9.9
+redis==5.0.7
+requests==2.32.3
+beautifulsoup4==4.12.3
+python-dotenv==1.0.1
+fastapi==0.115.0
+uvicorn==0.30.6
+prometheus-client==0.20.0
+pytest==8.3.3
