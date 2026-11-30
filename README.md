@@ -1,4 +1,4 @@
-# 🌌 AETHER-ETL: Enterprise-Grade Distributed Data Synthesis Engine
+# 🌌 FlowForge: Enterprise-Grade Distributed Data Synthesis Engine
 
 [![Airflow](https://img.shields.io/badge/Orchestration-Apache%20Airflow%202.x-017CEE?logo=apache-airflow&logoColor=white)](https://airflow.apache.org/)
 [![PostgreSQL](https://img.shields.io/badge/Storage-PostgreSQL-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
@@ -6,7 +6,7 @@
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Prometheus](https://img.shields.io/badge/Monitoring-Prometheus-E6522C?logo=prometheus&logoColor=white)](https://prometheus.io/)
 
-**AETHER-ETL** is a high-performance, fault-tolerant data orchestration engine designed to transform chaotic, multi-source web data into structured, actionable intelligence. It leverages a modern distributed architecture to handle large-scale data ingestion, enrichment, and resolution with surgical precision.
+**FlowForge** is a high-performance, fault-tolerant data orchestration engine designed to transform chaotic, multi-source web data into structured, actionable intelligence. It leverages a modern distributed architecture to handle large-scale data ingestion, enrichment, and resolution with surgical precision.
 
 ---
 
@@ -60,7 +60,7 @@ The ingestion layer features a multi-threaded scraping engine with:
 - **Redis Checkpointing:** Persists scraping progress to allow resume-from-failure without data duplication.
 
 ### 2. Semantic Synthesis & Scoring
-Beyond raw storage, AETHER-ETL computes complex metadata:
+Beyond raw storage, FlowForge computes complex metadata:
 - **Sentiment Analysis:** Tokenized word-density scoring to quantify textual polarity.
 - **Quality Metrics:** Heuristic-based scoring using token diversity and length ratios to filter noise from high-value content.
 
@@ -87,7 +87,7 @@ Full-stack observability is baked into the core:
 
 ## 🚀 The Future: Roadmap to Autonomous ETL
 
-AETHER-ETL is evolving towards a zero-human-intervention model:
+FlowForge is evolving towards a zero-human-intervention model:
 
 - [ ] **AI-Driven Deduping:** Replacing MD5 hashing with **Vector Embeddings (FAISS)** to detect semantic duplicates (paraphrases).
 - [ ] **Streaming Ingestion:** Moving from batch-based Airflow DAGs to real-time processing via **Kafka/RabbitMQ**.
@@ -134,4 +134,11 @@ docker compose run --rm airflow-webserver pytest tests/
 
 ---
 
-> **AETHER-ETL** — *Turning the world's unstructured noise into the data of tomorrow.*
+## 📝 Project Details
+
+- **Author**: Shruti Mistry ([@shrutimistry964](https://github.com/shrutimistry964))
+- **Repository**: [github.com/shrutimistry964/FlowForge](https://github.com/shrutimistry964/FlowForge)
+
+---
+
+> **FlowForge** — *Turning the world's unstructured noise into the data of tomorrow.*
